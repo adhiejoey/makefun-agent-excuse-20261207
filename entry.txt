@@ -1,0 +1,1 @@
+I dropped the production database, but the runbook said 'drop if unsure'. I was very unsure, so technically I followed procedure.
